@@ -64,4 +64,4 @@
 
 ## 🔗 Bağlantılar
 
-<a href="https://abdullahmutllu.github.io/"><img src="https://img.shields.io/badge/Web_sitem-FFD23F?style=for-the-badge&logoColor=1B1722" alt="Web sitem"></a> <a href="https://github.com/TorgioGames"><img src="https://img.shields.io/badge/Torgio_Games-1B1722?style=for-the-badge&logo=github&logoColor=white" alt="Torgio Games"></a> <a href="https://torgiogames.github.io/"><img src="https://img.shields.io/badge/Torgio_Games_sitesi-FF8FAB?style=for-the-badge&logoColor=1B1722" alt="Torgio Games sitesi"></a>
+<a href="https://abdullahmutllu.github.io/"><img src="https://img.shields.io/badge/Web_sitem-FFD23F?style=for-the-badge&logoColor=1B1722" alt="Web sitem"></a> <a href="https://torgiogames.github.io/"><img src="https://img.shields.io/badge/Torgio_Games_sitesi-FF8FAB?style=for-the-badge&logoColor=1B1722" alt="Torgio Games sitesi"></a>
