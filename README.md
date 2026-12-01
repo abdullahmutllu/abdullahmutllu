@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Merhaba, ben Abdullah Mutlu: full-stack ve CBS geliştiricisi, Torgio Games'in kurucusu" width="100%">
+  <img src="assets/banner.png" alt="Merhaba, ben Abdullah Mutlu: full-stack ve CBS geliştiricisi" width="100%">
 </p>
 
-**Mobil oyunlar**, **harita tabanlı web uygulamaları** ve **günlük işe yarayan araçlar** yapıyorum; ilk taslaktan mağaza sayfasına kadar. CBS ve full-stack projelerin yanında, Google Play'de on oyunu testte olan küçük bir stüdyo yürütüyorum: **Torgio Games**.
+**Mobil oyunlar**, **harita tabanlı web uygulamaları** ve **günlük işe yarayan araçlar** yapıyorum; ilk taslaktan mağaza sayfasına kadar.
 
 ## 🎮 Torgio Games
 
