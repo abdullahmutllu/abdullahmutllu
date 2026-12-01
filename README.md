@@ -8,18 +8,18 @@
 
 <table>
   <tr>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/duck-crossing/"><img src="assets/games/duck-crossing.png" width="80" alt="Duck Crossing"></a><br><sub><b>Duck Crossing</b><br>Yolu geç</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/smashtale/"><img src="assets/games/jarbreak.png" width="80" alt="Jarbreak"></a><br><sub><b>Jarbreak</b><br>Topla yık</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/lanterns-of-vela/"><img src="assets/games/lanterns-of-vela.png" width="80" alt="Lanterns of Vela"></a><br><sub><b>Lanterns of Vela</b><br>Renk sıralama</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/splashcard/"><img src="assets/games/splashcard.png" width="80" alt="Splashcard"></a><br><sub><b>Splashcard</b><br>Gizli nesne</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/albumway/"><img src="assets/games/albumway.png" width="80" alt="Albumway"></a><br><sub><b>Albumway</b><br>Yapboz solitaire</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/duck-crossing/"><img src="assets/gif/duck-crossing.gif" width="150" alt="Duck Crossing"></a><br><sub><b>Duck Crossing</b><br>Yolu geç</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/smashtale/"><img src="assets/gif/jarbreak.gif" width="150" alt="Jarbreak"></a><br><sub><b>Jarbreak</b><br>Topla yık</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/lanterns-of-vela/"><img src="assets/gif/lanterns-of-vela.gif" width="150" alt="Lanterns of Vela"></a><br><sub><b>Lanterns of Vela</b><br>Renk sıralama</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/splashcard/"><img src="assets/gif/splashcard.gif" width="150" alt="Splashcard"></a><br><sub><b>Splashcard</b><br>Gizli nesne</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/albumway/"><img src="assets/gif/albumway.gif" width="150" alt="Albumway"></a><br><sub><b>Albumway</b><br>Yapboz solitaire</sub></td>
   </tr>
   <tr>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/hollowbloom/"><img src="assets/games/hollowbloom.png" width="80" alt="Hollowbloom"></a><br><sub><b>Hollowbloom</b><br>Kart roguelike</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/wanderspot/"><img src="assets/games/wanderspot.png" width="80" alt="Wanderspot"></a><br><sub><b>Wanderspot</b><br>Farkı bul</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/blockwish/"><img src="assets/games/blockwish.png" width="80" alt="Blockwish"></a><br><sub><b>Blockwish</b><br>Blok bulmaca</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/birdakika/"><img src="assets/games/bir-dakika.png" width="80" alt="Bir Dakika"></a><br><sub><b>Bir Dakika</b><br>Zaman döngüsü gizemi</sub></td>
-    <td align="center" width="20%"><a href="https://torgiogames.github.io/wobblets/"><img src="assets/games/wobblets.png" width="80" alt="Wobblets"></a><br><sub><b>Wobblets</b><br>Renk bulmacası</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/hollowbloom/"><img src="assets/gif/hollowbloom.gif" width="150" alt="Hollowbloom"></a><br><sub><b>Hollowbloom</b><br>Kart roguelike</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/wanderspot/"><img src="assets/gif/wanderspot.gif" width="150" alt="Wanderspot"></a><br><sub><b>Wanderspot</b><br>Farkı bul</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/blockwish/"><img src="assets/gif/blockwish.gif" width="150" alt="Blockwish"></a><br><sub><b>Blockwish</b><br>Blok bulmaca</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/birdakika/"><img src="assets/gif/bir-dakika.gif" width="150" alt="Bir Dakika"></a><br><sub><b>Bir Dakika</b><br>Zaman döngüsü gizemi</sub></td>
+    <td align="center" width="20%"><a href="https://torgiogames.github.io/wobblets/"><img src="assets/gif/wobblets.gif" width="150" alt="Wobblets"></a><br><sub><b>Wobblets</b><br>Renk bulmacası</sub></td>
   </tr>
 </table>
 
