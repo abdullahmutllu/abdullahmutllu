@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Merhaba, ben Abdullah Mutlu: full-stack ve CBS geliştiricisi" width="100%">
 </p>
 
-**Mobil oyunlar**, **harita tabanlı web uygulamaları** ve **günlük işe yarayan araçlar** yapıyorum; ilk taslaktan mağaza sayfasına kadar.
+**Mobil oyunlar**, **harita tabanlı web uygulamaları**, **yapay zekâ destekli ürünler** ve **günlük işe yarayan araçlar** yapıyorum; ilk taslaktan mağaza sayfasına kadar.
 
 ## 🎮 Torgio Games
 
@@ -166,6 +166,19 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
   </tr>
 </table>
 
+## 🤖 Yapay zekâ
+
+Dil modellerini ürünlere **RAG (retrieval-augmented generation)** mimarisiyle entegre ediyorum: model yanıtını ezberinden değil, ürünün kendi verisinden üretir.
+
+Genel kurgu:
+
+1. **Hazırlık.** İçerik anlamlı parçalara bölünür; her parça bir embedding vektörüne çevrilir ve **vektör veritabanında** saklanır.
+2. **Arama.** Kullanıcının sorusu da vektöre çevrilir; anlamca en yakın parçalar benzerlik aramasıyla bulunur.
+3. **Süzme.** Kesin kurallar modele bırakılmaz; kural tabanlı bir ön filtreyle uygulanır.
+4. **Yanıt.** Model yalnızca bulunan içerikle yanıt üretir; içerikte olmayan konuda tahmin yürütmez.
+
+Bu yapıyı, restoranlar için geliştirdiğim sipariş ürünü **[Servio AI](https://abdullahmutllu.github.io/projects/servio-ai/)**'da kullandım: asistan, önerilerini menü verisine dayandırır.
+
 ## 🧰 Kullandıklarım
 
 **Oyun ve mobil**<br>
@@ -176,6 +189,9 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
 
 **Sunucu tarafı**<br>
 <img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"> <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare">
+
+**Yapay zekâ**<br>
+<img src="https://img.shields.io/badge/RAG-0F766E?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Embedding-334155?style=flat-square" alt="Embedding"> <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square" alt="Qdrant"> <img src="https://img.shields.io/badge/OpenAI-1B1722?style=flat-square" alt="OpenAI">
 
 ## 🔗 Bağlantılar
 
