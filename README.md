@@ -139,7 +139,7 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
   <tr>
     <td align="center" valign="top" width="50%">
       <br>
-      <img src="assets/gif/gunsonu.gif" width="260" alt="GünSonu ekranları">
+      <img src="assets/gif/gunsonu.gif" width="260" alt="GünSonu kullanım akışı">
       <h3><img src="assets/gunsonu.png" width="30" align="top" alt=""> GünSonu</h3>
       Fırın ve pastanelerin gün sonu ürünlerini en az yarı fiyatına sunan sürpriz paket uygulaması.
       <br><br>
