@@ -143,16 +143,23 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
       <sub>Bu akşam yakınında kim çalıyor? Dinleyici, sanatçı ve mekân için canlı müzik uygulaması. Google Play'de kapalı testte.</sub>
     </td>
     <td width="50%" valign="top">
-      <b>🗺️ <a href="https://github.com/abdullahmutllu/DepoStokKontrolSistemiCBS">Depo ve Stok CBS</a></b><br>
-      <sub>Harita entegrasyonlu, 3B görselleştirmeli, yapay zekâ destekli depo ve stok yönetimi.</sub>
+      <img src="assets/gunsonu.png" width="44" align="left" alt="">
+      <b>GünSonu</b><br>
+      <sub>Fırın ve pastanelerin gün sonu ürünlerini en az yarı fiyatına sunan sürpriz paket uygulaması. Geliştiriliyor.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <b>🗺️ <a href="https://github.com/abdullahmutllu/DepoStokKontrolSistemiCBS">Depo ve Stok CBS</a></b><br>
+      <sub>Harita entegrasyonlu, 3B görselleştirmeli, yapay zekâ destekli depo ve stok yönetimi.</sub>
+    </td>
+    <td width="50%" valign="top">
       <b>⌚ <a href="https://github.com/abdullahmutllu/kaliber">Kaliber</a></b><br>
       <sub>Yapay zekâ destekli saat pazaryeri ve saat dergisi demosu.</sub>
     </td>
-    <td width="50%" valign="top">
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <b>✏️ <a href="https://github.com/abdullahmutllu/OpenlayerMapDrawApplication">Harita Çizim</a></b><br>
       <sub>OpenLayers ve .NET API ile harita üzerinde şekil çiz, düzenle, kaydet.</sub>
     </td>
