@@ -150,7 +150,7 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
     </td>
     <td align="center" valign="top" width="50%">
       <br>
-      <a href="https://abdullahmutllu.github.io/citytune/"><img src="assets/gif/citytune.gif" width="260" alt="CityTune ekranları"></a>
+      <a href="https://abdullahmutllu.github.io/citytune/"><img src="assets/gif/citytune.gif" width="260" alt="CityTune kullanım akışı"></a>
       <h3><img src="assets/citytune.png" width="30" align="top" alt=""> CityTune</h3>
       Bu akşam yakınında kim çalıyor? Dinleyici, sanatçı ve mekân için canlı müzik uygulaması.
       <br><br>
