@@ -133,21 +133,38 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
 
 <p align="center"><a href="https://github.com/TorgioGames/games"><b>Bütün oyunlar, fragmanlar ve mağaza sayfaları →</b></a></p>
 
-## ✨ Öne çıkanlar
+## 📱 Uygulamalar
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/abdullahmutllu/citytune"><img src="assets/citytune.png" width="44" align="left"></a>
-      <b><a href="https://github.com/abdullahmutllu/citytune">CityTune</a></b><br>
-      <sub>Bu akşam yakınında kim çalıyor? Dinleyici, sanatçı ve mekân için canlı müzik uygulaması. Google Play'de kapalı testte.</sub>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <img src="assets/gif/gunsonu.gif" width="260" alt="GünSonu ekranları">
+      <h3><img src="assets/gunsonu.png" width="30" align="top" alt=""> GünSonu</h3>
+      Fırın ve pastanelerin gün sonu ürünlerini en az yarı fiyatına sunan sürpriz paket uygulaması.
+      <br><br>
+      <code>Pazaryeri</code> · <code>Geliştiriliyor</code>
+      <br><br>
+      <a href="https://abdullahmutllu.github.io/projects/gunsonu/"><b>Proje sayfası →</b></a>
+      <br><br>
     </td>
-    <td width="50%" valign="top">
-      <img src="assets/gunsonu.png" width="44" align="left" alt="">
-      <b>GünSonu</b><br>
-      <sub>Fırın ve pastanelerin gün sonu ürünlerini en az yarı fiyatına sunan sürpriz paket uygulaması. Geliştiriliyor.</sub>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://abdullahmutllu.github.io/citytune/"><img src="assets/gif/citytune.gif" width="260" alt="CityTune ekranları"></a>
+      <h3><img src="assets/citytune.png" width="30" align="top" alt=""> CityTune</h3>
+      Bu akşam yakınında kim çalıyor? Dinleyici, sanatçı ve mekân için canlı müzik uygulaması.
+      <br><br>
+      <code>Canlı müzik</code> · <code>Google Play'de kapalı testte</code>
+      <br><br>
+      <a href="https://abdullahmutllu.github.io/citytune/"><b>Tanıtım sitesi →</b></a>
+      <br><br>
     </td>
   </tr>
+</table>
+
+## ✨ Öne çıkanlar
+
+<table>
   <tr>
     <td width="50%" valign="top">
       <b>🗺️ <a href="https://github.com/abdullahmutllu/DepoStokKontrolSistemiCBS">Depo ve Stok CBS</a></b><br>
