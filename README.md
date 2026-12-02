@@ -167,10 +167,12 @@ Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görsell
 <table>
   <tr>
     <td width="50%" valign="top">
+      <img src="assets/spacer.png" width="1000" height="1" alt=""><br>
       <b>🗺️ <a href="https://github.com/abdullahmutllu/DepoStokKontrolSistemiCBS">Depo ve Stok CBS</a></b><br>
       <sub>Harita entegrasyonlu, 3B görselleştirmeli, yapay zekâ destekli depo ve stok yönetimi.</sub>
     </td>
     <td width="50%" valign="top">
+      <img src="assets/spacer.png" width="1000" height="1" alt=""><br>
       <b>⌚ <a href="https://github.com/abdullahmutllu/kaliber">Kaliber</a></b><br>
       <sub>Yapay zekâ destekli saat pazaryeri ve saat dergisi demosu.</sub>
     </td>
