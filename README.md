@@ -8,145 +8,128 @@
 
 Google Play'de kapalı testteki on oyun. Her biri internetsiz oynanır; görseller oyunların kendi oynanış kayıtlarıdır.
 
-<a href="https://torgiogames.github.io/duck-crossing/"><img align="left" width="250" src="assets/gif/duck-crossing.gif" alt="Duck Crossing oynanışı"></a>
-
-### <img src="assets/icon/duck-crossing.png" width="34" align="top" alt=""> Duck Crossing
-
-Sevimli ördek oyunu: yollardan zıpla, yavruları yuvaya götür. İki kişilik oynanır.
-
-`Arcade` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/duck-crossing/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/smashtale/"><img align="right" width="250" src="assets/gif/jarbreak.gif" alt="Jarbreak oynanışı"></a>
-
-### <img src="assets/icon/jarbreak.png" width="34" align="top" alt=""> Jarbreak
-
-Topla kule yıkma oyunu: çömlekleri kır, renkleri kurtar. 500 bölüm.
-
-`Fizik bulmaca` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/smashtale/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/lanterns-of-vela/"><img align="left" width="250" src="assets/gif/lanterns-of-vela.gif" alt="Lanterns of Vela oynanışı"></a>
-
-### <img src="assets/icon/lanterns-of-vela.png" width="34" align="top" alt=""> Lanterns of Vela
-
-Rahatlatıcı renk bulmacası: fenerleri yak, Vela'yı yeniden aydınlat.
-
-`Renk sıralama` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/lanterns-of-vela/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/splashcard/"><img align="right" width="250" src="assets/gif/splashcard.gif" alt="Splashcard oynanışı"></a>
-
-### <img src="assets/icon/splashcard.png" width="34" align="top" alt=""> Splashcard
-
-Gizli nesne ve boyama oyunu: damlaları bul, 20 şehri renklendir.
-
-`Gizli nesne` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/splashcard/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/albumway/"><img align="left" width="250" src="assets/gif/albumway.gif" alt="Albumway oynanışı"></a>
-
-### <img src="assets/icon/albumway.png" width="34" align="top" alt=""> Albumway
-
-Yapboz parçalarını solitaire gibi çek, fotoğrafları tamamla, dünyayı gez.
-
-`Yapboz solitaire` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/albumway/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/hollowbloom/"><img align="right" width="250" src="assets/gif/hollowbloom.gif" alt="Hollowbloom oynanışı"></a>
-
-### <img src="assets/icon/hollowbloom.png" width="34" align="top" alt=""> Hollowbloom
-
-Roguelike kart savaşı: deste kur, elementleri birleştir, patronları yen.
-
-`Kart roguelike` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/hollowbloom/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/wanderspot/"><img align="left" width="250" src="assets/gif/wanderspot.gif" alt="Wanderspot oynanışı"></a>
-
-### <img src="assets/icon/wanderspot.png" width="34" align="top" alt=""> Wanderspot
-
-85 boyalı kartpostalda farkları bul. Rahatlatıcı bir fark bulmaca.
-
-`Farkı bul` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/wanderspot/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/blockwish/"><img align="right" width="250" src="assets/gif/blockwish.gif" alt="Blockwish oynanışı"></a>
-
-### <img src="assets/icon/blockwish.png" width="34" align="top" alt=""> Blockwish
-
-Satırları temizle, küçük maketler kur. Süre ve can sınırı yok.
-
-`Blok bulmaca` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/blockwish/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/birdakika/"><img align="left" width="250" src="assets/gif/bir-dakika.gif" alt="Bir Dakika oynanışı"></a>
-
-### <img src="assets/icon/bir-dakika.png" width="34" align="top" alt=""> Bir Dakika
-
-Zaman döngülü dedektif hikâyesi: dakikayı geri sar, son günü çöz.
-
-`Hikâyeli gizem` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/birdakika/)**
-
-<br clear="all">
-
----
-
-<a href="https://torgiogames.github.io/wobblets/"><img align="right" width="250" src="assets/gif/wobblets.gif" alt="Wobblets oynanışı"></a>
-
-### <img src="assets/icon/wobblets.png" width="34" align="top" alt=""> Wobblets
-
-Jöle renk bulmacası: dostları kapılarına sürükle, birleştir, süreyi yen.
-
-`Renk bulmacası` · `Android` · `İnternetsiz`
-
-**[Oyunun sitesi →](https://torgiogames.github.io/wobblets/)**
-
-<br clear="all">
-
----
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/duck-crossing/"><img src="assets/gif/duck-crossing.gif" width="260" alt="Duck Crossing oynanışı"></a>
+      <h3><img src="assets/icon/duck-crossing.png" width="30" align="top" alt=""> Duck Crossing</h3>
+      Sevimli ördek oyunu: yollardan zıpla, yavruları yuvaya götür. İki kişilik oynanır.
+      <br><br>
+      <code>Arcade</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/duck-crossing/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/smashtale/"><img src="assets/gif/jarbreak.gif" width="260" alt="Jarbreak oynanışı"></a>
+      <h3><img src="assets/icon/jarbreak.png" width="30" align="top" alt=""> Jarbreak</h3>
+      Topla kule yıkma oyunu: çömlekleri kır, renkleri kurtar. 500 bölüm.
+      <br><br>
+      <code>Fizik bulmaca</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/smashtale/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/lanterns-of-vela/"><img src="assets/gif/lanterns-of-vela.gif" width="260" alt="Lanterns of Vela oynanışı"></a>
+      <h3><img src="assets/icon/lanterns-of-vela.png" width="30" align="top" alt=""> Lanterns of Vela</h3>
+      Rahatlatıcı renk bulmacası: fenerleri yak, Vela'yı yeniden aydınlat.
+      <br><br>
+      <code>Renk sıralama</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/lanterns-of-vela/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/splashcard/"><img src="assets/gif/splashcard.gif" width="260" alt="Splashcard oynanışı"></a>
+      <h3><img src="assets/icon/splashcard.png" width="30" align="top" alt=""> Splashcard</h3>
+      Gizli nesne ve boyama oyunu: damlaları bul, 20 şehri renklendir.
+      <br><br>
+      <code>Gizli nesne</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/splashcard/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/albumway/"><img src="assets/gif/albumway.gif" width="260" alt="Albumway oynanışı"></a>
+      <h3><img src="assets/icon/albumway.png" width="30" align="top" alt=""> Albumway</h3>
+      Yapboz parçalarını solitaire gibi çek, fotoğrafları tamamla, dünyayı gez.
+      <br><br>
+      <code>Yapboz solitaire</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/albumway/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/hollowbloom/"><img src="assets/gif/hollowbloom.gif" width="260" alt="Hollowbloom oynanışı"></a>
+      <h3><img src="assets/icon/hollowbloom.png" width="30" align="top" alt=""> Hollowbloom</h3>
+      Roguelike kart savaşı: deste kur, elementleri birleştir, patronları yen.
+      <br><br>
+      <code>Kart roguelike</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/hollowbloom/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/wanderspot/"><img src="assets/gif/wanderspot.gif" width="260" alt="Wanderspot oynanışı"></a>
+      <h3><img src="assets/icon/wanderspot.png" width="30" align="top" alt=""> Wanderspot</h3>
+      85 boyalı kartpostalda farkları bul. Rahatlatıcı bir fark bulmaca.
+      <br><br>
+      <code>Farkı bul</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/wanderspot/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/blockwish/"><img src="assets/gif/blockwish.gif" width="260" alt="Blockwish oynanışı"></a>
+      <h3><img src="assets/icon/blockwish.png" width="30" align="top" alt=""> Blockwish</h3>
+      Satırları temizle, küçük maketler kur. Süre ve can sınırı yok.
+      <br><br>
+      <code>Blok bulmaca</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/blockwish/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/birdakika/"><img src="assets/gif/bir-dakika.gif" width="260" alt="Bir Dakika oynanışı"></a>
+      <h3><img src="assets/icon/bir-dakika.png" width="30" align="top" alt=""> Bir Dakika</h3>
+      Zaman döngülü dedektif hikâyesi: dakikayı geri sar, son günü çöz.
+      <br><br>
+      <code>Hikâyeli gizem</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/birdakika/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <br>
+      <a href="https://torgiogames.github.io/wobblets/"><img src="assets/gif/wobblets.gif" width="260" alt="Wobblets oynanışı"></a>
+      <h3><img src="assets/icon/wobblets.png" width="30" align="top" alt=""> Wobblets</h3>
+      Jöle renk bulmacası: dostları kapılarına sürükle, birleştir, süreyi yen.
+      <br><br>
+      <code>Renk bulmacası</code> · <code>İnternetsiz</code>
+      <br><br>
+      <a href="https://torgiogames.github.io/wobblets/"><b>Oyunun sitesi →</b></a>
+      <br><br>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><a href="https://github.com/TorgioGames/games"><b>Bütün oyunlar, fragmanlar ve mağaza sayfaları →</b></a></p>
 
